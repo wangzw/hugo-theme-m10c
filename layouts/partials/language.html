@@ -4,7 +4,7 @@
     {{- if ne $key 0 }}
     {{ $.Site.Params.menu_item_separator | default " - " | safeHTML }}
     {{- end }}
-  <a href="{{ .Permalink }}" onclick="localStorage.setItem('preferred-lang','{{ $item.Language.Lang }}')">{{ $item.Language.LanguageName }}</a>
+  <a href="{{ .Permalink }}" onclick="localStorage.setItem('preferred-lang','{{ $item.Language.Lang }}')">{{ $item.Language.Label }}</a>
   {{ end }}
 </div>
 {{- end }}
