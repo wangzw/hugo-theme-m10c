@@ -90,9 +90,9 @@ to all icons from the Simple Icons library. (e.g., brand-github, brand-x, brand-
 
 ### Styling
 
-To override styles using scss, add a file called `_extra.scss` to `[path]/assets/css/`
+To override styles using scss, add a file called `_extra.scss` to `[path]/assets/css/`. Start it with `@use 'variables' as *;` to use the theme colors, such as `$primary-color`.
 
-**Note:** Hugo releases come in two versions, `hugo` and `hugo_extended`. You need `hugo_extended` to automatically compile your scss.
+**Note:** The scss is compiled by [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass), which you need to install. Hugo 0.170.0 or later is required.
 
 ## License
 
